@@ -1,2 +1,4 @@
 # Local Netlify folder
 .netlify
+# The published folder, built by scripts/build.mjs
+/dist/
